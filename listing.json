@@ -1,0 +1,37 @@
+{
+  "name": "dsh-export-check",
+  "displayName": {
+    "en": "Export Check",
+    "zh": "交付体检"
+  },
+  "tagline": {
+    "en": "Will this .",
+    "zh": "发出去之前，看它会不会错版"
+  },
+  "description": {
+    "en": "Will this .docx/.pptx/.xlsx/.pdf survive Word, PowerPoint and WPS? Deterministic pre-send checks for missing fonts, stale TOC fields, dangling images, split tables, margins outside the printable area and broken formulas. Reports only, never edits.",
+    "zh": "这份 .docx/.pptx/.xlsx/.pdf 在 Word、PowerPoint、WPS 里会不会错版？发送前确定性检查缺字体、目录域未更新、图片丢失、表格断裂、页边距越界和公式损坏。只报告，不改文件。"
+  },
+  "tags": [
+    "dsh",
+    "docx",
+    "pptx",
+    "office",
+    "export"
+  ],
+  "tools": [
+    "export_check",
+    "export_check_batch"
+  ],
+  "commands": [
+    "xcheck"
+  ],
+  "install": "dsh plugin --profile web add dsh-export-check",
+  "compat": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0",
+    "node": ">=20",
+    "l5": true
+  },
+  "license": "MIT",
+  "price": 0
+}
