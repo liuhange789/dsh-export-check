@@ -183,7 +183,7 @@ test('tools and commands work end to end on a directory', async () => {
     await writeFile(path.join(dir, 'out', 'deck.pptx'), pptx())
     await writeFile(path.join(dir, 'out', 'notes.txt'), 'ignored')
     const state = mockCtx()
-    const ctx = { ...state, commands: state.commandsApi, tools: state.toolsApi }
+    const ctx = { ...state, commands: state.commandsApi, tools: state.toolsApi, authorizedPaths: [dir] }
     const dispose = apply(ctx, { locale: 'en' })
 
     const single = await state.tools.get('export_check').execute({ path: path.join(dir, 'out', 'deck.pptx') }, {})
