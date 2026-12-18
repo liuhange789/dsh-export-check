@@ -1,6 +1,6 @@
 {
   "name": "dsh-export-check",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Will this .docx/.pptx/.xlsx/.pdf survive Word, PowerPoint and WPS? Deterministic pre-send checks for missing fonts, stale TOC fields, dangling images, split tables, margins outside the printable area and broken formulas. Reports only, never edits.",
   "keywords": [
     "dsh",
